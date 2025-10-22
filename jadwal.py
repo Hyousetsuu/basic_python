@@ -18,4 +18,4 @@ def jadwal_hari(hari=None):
         for h, matkul in jadwal.items():
             print(f"- {h.capitalize()}: {matkul}")
 
-jadwal_hari("Selasa") 
+jadwal_hari("Sabtu")

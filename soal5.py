@@ -8,7 +8,6 @@ logging.basicConfig(
     level=logging.INFO,
     format='%(levelname)s: %(message)s'
 )
-
 def main():
     try:
         logging.info("Program dimulai...")
@@ -21,7 +20,7 @@ def main():
             writer = csv.writer(f)
             writer.writerow(["nim", "nama", "hadir_uts"])
             writer.writerow(["230103140", "Lintang", 1])
-            writer.writerow(["230103132", "Egie", 0])
+            writer.writerow(["230103132", "Egie", 1])
             writer.writerow(["230103256", "Ivan", 1])
             writer.writerow(["230103124", "Bagus", 1])
 
